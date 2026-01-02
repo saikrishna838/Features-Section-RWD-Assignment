@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg-container {
+    background-color: #ffffff;
+    height: 100vh;
+    background-size: cover;
+}
+
+.features-heading {
+    color: #323f4b;
+    font-size: 45px;
+    font-family: "Roboto";
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.features-description {
+    color: #9aa5b1;
+    font-size: 30px;
+    font-family: "Roboto";
+    font-weight: normal;
+    text-align: center;
+}
+
+.icon {
+    height: 150px;
+    width: 150px;
+}
+
+.vector-heading {
+    color: #323f4b;
+    font-size: 32px;
+    font-family: "Roboto";
+    font-weight: bold;
+
+
+}
+
+.vector-description {
+    color: #7b8794;
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 600;
+
+
+}
